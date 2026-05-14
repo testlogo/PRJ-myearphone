@@ -1,0 +1,31 @@
+# 编译中间产物
+objs/
+*.o
+*.bc
+
+# SDK 预编译库
+cpu/br28/liba/
+
+# 构建输出（elf/bin/lst/map）
+cpu/br28/tools/*.elf
+cpu/br28/tools/*.bin
+cpu/br28/tools/*.lst
+cpu/br28/tools/*.map
+cpu/br28/tools/*.bc
+cpu/br28/tools/*.txt
+cpu/br28/tools/update.ufw
+cpu/br28/tools/*.fw
+cpu/br28/tools/uboot*.boot
+cpu/br28/tools/JL/
+cpu/br28/tools/download/
+
+# Windows 工具
+tools/utils/*.exe
+tools/utils/*.dll
+
+# 其他 SDK 第三方预编译库
+apps/common/device/sensor/hr_sensor/hx3918/*.a
+apps/common/third_party_profile/tuya_protocol/sdk/lib/*.a
+
+# IDE
+.vscode/
