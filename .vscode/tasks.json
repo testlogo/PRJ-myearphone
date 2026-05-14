@@ -1,0 +1,52 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        // --- 组合 A: 编译 + 下载 + 重启 (设为默认) ---
+        {
+            "label": "Build & Download & Reboot",
+            "dependsOn": [ "build && download", "reboot" ],
+            "dependsOrder": "sequence",
+            "group": { "kind": "build", "isDefault": true }
+        },
+        // 1. 编译并下载 (你原本的任务)
+        {
+            "label": "build && download",
+            "type": "shell",
+            "windows": { "command": ".vscode/winmk.bat all" },
+            "command": "make all -j`nproc`",
+        },
+        // 2. 仅下载 (利用 winmk.bat 或直接调 download.bat)
+        {
+            "label": "only_download",
+            "type": "shell",
+            "windows": {
+                // 如果 winmk.bat 支持 download 参数则用 winmk，否则直接调  download.bat
+                "command": "./download.bat ..\\.. download"
+            },
+            "command": "./download.bat ..\\.. download"
+        },
+        // 3. 重启
+        {
+            "label": "reboot",
+            "type": "shell",
+            "windows": { "command": "cpu\\br28\\tools\\reboot.bat" },
+            "command": "cpu/br28/tools/reboot.bat",
+            "presentation": { "reveal": "silent" }
+        },
+        
+        // --- 组合 B: 仅下载 + 重启 (不带编译) ---
+        {
+            "label": "Download & Reboot",
+            "dependsOn": [ "only_download", "reboot" ],
+            "dependsOrder": "sequence",
+            "group": "build"
+        },
+        {
+            "label": "clean",
+            "type": "shell",
+            "windows": { "command": ".vscode/winmk.bat clean" },
+            "command": "make clean -j`nproc`",
+            "group": "build"
+        }
+    ]
+}
