@@ -22,10 +22,14 @@ cpu/br28/tools/download/
 # Windows 工具
 tools/utils/*.exe
 tools/utils/*.dll
+tools/utils/*.bat
 
 # 其他 SDK 第三方预编译库
 apps/common/device/sensor/hr_sensor/hx3918/*.a
 apps/common/third_party_profile/tuya_protocol/sdk/lib/*.a
+
+# 杂项
+nul
 
 # IDE
 .vscode/
