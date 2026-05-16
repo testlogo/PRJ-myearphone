@@ -6038,11 +6038,11 @@ OUTPUT(cpu/br28/tools/sdk.elf elf32-pi32v2)
 .debug_frame    0x00000000    0x1ce1c
  .debug_frame   0x00000000    0x1ce1c cpu/br28/tools/sdk.elf.o
 
-.debug_line     0x00000000    0xd5cfb
- .debug_line    0x00000000    0xd5aec cpu/br28/tools/sdk.elf.o
- .debug_line    0x000d5aec       0x30 objs/apps/earphone/sdk_version.z.S.o
- .debug_line    0x000d5b1c      0x127 cpu/br28/liba/cpu.a(startup.S.o)
- .debug_line    0x000d5c43       0xb8 cpu/br28/liba/system.a(movable.S.o)
+.debug_line     0x00000000    0xd5d6e
+ .debug_line    0x00000000    0xd5b5f cpu/br28/tools/sdk.elf.o
+ .debug_line    0x000d5b5f       0x30 objs/apps/earphone/sdk_version.z.S.o
+ .debug_line    0x000d5b8f      0x127 cpu/br28/liba/cpu.a(startup.S.o)
+ .debug_line    0x000d5cb6       0xb8 cpu/br28/liba/system.a(movable.S.o)
 
 .debug_aranges  0x00000000       0x48
  .debug_aranges

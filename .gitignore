@@ -3,33 +3,40 @@ objs/
 *.o
 *.bc
 
-# SDK 预编译库
-cpu/br28/liba/
+# 链接输出
+cpu/br28/tools/sdk.elf
+cpu/br28/tools/sdk.elf.*
+cpu/br28/tools/sdk.lst
+cpu/br28/tools/sdk.map
 
-# 构建输出（elf/bin/lst/map）
-cpu/br28/tools/*.elf
+# 固件输出
 cpu/br28/tools/*.bin
-cpu/br28/tools/*.lst
-cpu/br28/tools/*.map
-cpu/br28/tools/*.bc
-cpu/br28/tools/*.txt
 cpu/br28/tools/update.ufw
 cpu/br28/tools/*.fw
-cpu/br28/tools/uboot*.boot
+cpu/br28/tools/uboot*.boot*
+cpu/br28/tools/br28loader.uart
+
+# JL 工具产物
 cpu/br28/tools/JL/
-cpu/br28/tools/download/
+cpu/br28/tools/json.txt
 
-# Windows 工具
-tools/utils/*.exe
-tools/utils/*.dll
-tools/utils/*.bat
+# 构建临时文件
+cpu/br28/tools/*.tmp
 
-# 其他 SDK 第三方预编译库
-apps/common/device/sensor/hr_sensor/hx3918/*.a
-apps/common/third_party_profile/tuya_protocol/sdk/lib/*.a
-
-# 杂项
+# Windows 构建重定向
 nul
 
-# IDE
-.vscode/
+# AI / Agent 本地文件（不上传）
+.reasonix/
+.claude/
+.gitnexus/
+AGENTS.md
+CLAUDE.md
+REASONIX.md
+
+
+# 自动生成文件
+skills-lock.json
+
+# PowerShell 临时文件
+$null
